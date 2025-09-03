@@ -13,7 +13,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/peter-evans/find-comment.git"
+    "url": "git+https://github.com/tktl-forks/find-comment.git"
   },
   "keywords": [
     "actions",
